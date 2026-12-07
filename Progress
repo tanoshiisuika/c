@@ -5,7 +5,7 @@ unit4                 -[][][][][]
 unit5                 -[][][][][]
 array_fundementals    -[][][][][]
 array_structure       -[x][][][][]
-assignment_operator   -[][][][][]
+assignment_operator   -[x][][][][]
 basic_arithmetic      -[][][][][]
 basic_c_structure     -[][][][][]
 calloc_memory_allocation
